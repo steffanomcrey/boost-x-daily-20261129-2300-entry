@@ -1,6 +1,8 @@
 # Boost X entry: four quote posts for make.fun
 
 [![make.fun · boost-x-daily-20261129-2300](https://make.fun/badge/boost-x-daily-20261129-2300.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![rank](https://make.fun/badge/boost-x-daily-20261129-2300/steffanomcrey/boost-x-daily-20261129-2300-entry/rank.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
+[![reward](https://make.fun/badge/boost-x-daily-20261129-2300/steffanomcrey/boost-x-daily-20261129-2300-entry/reward.svg)](https://make.fun/bounty/boost-x-daily-20261129-2300?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261129-2300)
 
 This repository hands in four quote posts made from the public X account
 @PameliaNat27455, each quoting a different recent post by @makefunai, for
