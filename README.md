@@ -7,6 +7,20 @@ This repository hands in four quote posts made from the public X account
 make.fun's "Boost make.fun's newest posts on X" bounty. Their addresses are
 listed in `POSTS.json` at the root.
 
+## The posts
+
+Each quote post below quotes a different @makefunai pool post and carries the
+entrant's play code in its own words:
+
+1. https://x.com/PameliaNat27455/status/2127186722475962521 quotes
+   https://x.com/makefunai/status/2127165006102057234
+2. https://x.com/PameliaNat27455/status/2127186981922980127 quotes
+   https://x.com/makefunai/status/2127164702958498053
+3. https://x.com/PameliaNat27455/status/2127187225926648149 quotes
+   https://x.com/makefunai/status/2127104272399556754
+4. https://x.com/PameliaNat27455/status/2127187510820511917 quotes
+   https://x.com/makefunai/status/2127104047454748981
+
 ## Run it
 
 ```sh
